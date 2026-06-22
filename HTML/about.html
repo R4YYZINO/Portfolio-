@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Mohammed Rayan</title>
+    <style>
+        /* --- Base Reset & Full Height Sticky Layout --- */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #3b62d1;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* --- 1. Responsive Header Navigation --- */
+        header {
+            background-color: #ef2323;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap; /* Allows wrap on mobile phones */
+            gap: 15px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: normal;
+        }
+        header nav {
+            display: flex;
+            gap: 30px;
+        }
+        header nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 22px;
+        }
+        header nav a.active {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+            text-decoration-thickness: 3px;
+        }
+
+        /* --- 2. Intro Title Section --- */
+        .page-title {
+            margin-bottom: 40px;
+        }
+        .page-title h2 {
+            font-size: 32px;
+            margin: 0 0 5px 0;
+            font-weight: bold;
+        }
+        .page-title p {
+            font-size: 16px;
+            color: #d1d5db;
+            margin: 0;
+        }
+
+        /* --- 3. Desktop 2x2 Grid Layout --- */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* 2 Columns on desktop */
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background-color: #557ced;
+            padding: 25px;
+            border-radius: 4px;
+        }
+        .card-icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+        .card h3 {
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 0 0 12px 0;
+            font-weight: bold;
+        }
+        .card p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 0;
+            color: #e0e7ff;
+        }
+
+        /* --- 4. White Footer Social Links --- */
+        footer {
+            background-color: #ffffff;
+            padding: 25px 40px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        footer a {
+            color: #71717a;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mohammed Rayan</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="Contact Us.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        
+        <div class="page-title">
+            <h2>About me</h2>
+            <p>Get to know me a little better</p>
+        </div>
+
+        <section class="about-grid">
+            
+            <div class="card">
+                <div class="card-icon">👤</div>
+                <h3>Who I Am</h3>
+                <p>I'm Mohammed Rayan, a student passionate about cybersecurity and motor sport. I aspire to work within the motor sport industry and the world of tech.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏅</div>
+                <h3>Head Boy - Year 11</h3>
+                <p>Over the years I've developed strong communication and leadership skills. As Head Boy, I learned to understand people’s needs and bring them forward to meet requirements.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>Cybersecurity</h3>
+                <p>I take courses on Coursera and tackle challenges on UK Bebras to continuously build and sharpen my cybersecurity knowledge.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏎️</div>
+                <h3>Hobbies & Interests</h3>
+                <p>I'm passionate about motorsport, especially Formula1. I follow the sport closely and aspire to one day work within the industry.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Email</a>
+    </footer>
+
+</body>
+</html>

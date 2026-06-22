@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Rayan - Portfolio</title>
+    <style>
+        /* --- Base Reset & Sticky Footer Layout --- */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #3b62d1; /* The royal blue page background */
+            color: #ffffff;
+            
+            /* Pushes footer to the absolute window bottom */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Makes the content expand to fill the blank middle space */
+        main {
+            flex: 1;
+        }
+
+        /* --- 1. Navigation Header --- */
+        header {
+            background-color: #ef2323; /* Bright red banner */
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: normal;
+        }
+        header nav {
+            display: flex;
+            gap: 30px;
+        }
+        header nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 22px;
+        }
+        /* Thick under-spaced active line for Home link */
+        header nav a.active {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+            text-decoration-thickness: 3px;
+        }
+
+        /* --- 2. Hero Section --- */
+        .hero-section {
+            text-align: center;
+            padding: 50px 20px 30px 20px;
+        }
+        .profile-icon {
+            width: 85px;
+            height: 85px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+        }
+        .hero-section h2 {
+            font-size: 36px;
+            margin: 0 0 10px 0;
+            font-weight: normal;
+        }
+        .hero-section p {
+            font-size: 14px;
+            color: #d1d5db;
+            margin: 0 0 30px 0;
+        }
+        .btn-work {
+            background-color: #d1d5db; /* Grey button wrapper */
+            color: #1e3a8a;
+            text-decoration: none;
+            padding: 12px 30px;
+            font-weight: bold;
+            font-size: 15px;
+            border-radius: 2px;
+            display: inline-block;
+        }
+
+        /* --- 3. 3-Column Info Cards Section --- */
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px 40px 80px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #557ced; /* Lighter matching card blue */
+            flex: 1; /* Forces cards to stay perfectly equal in width */
+            padding: 25px;
+            border-radius: 4px;
+            min-height: 260px;
+        }
+        .card-icon {
+            margin-bottom: 15px;
+            font-size: 35px;
+            display: inline-block;
+        }
+        .card h3 {
+            font-size: 18px;
+            margin: 0 0 15px 0;
+            font-weight: bold;
+        }
+        .card p {
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0;
+            color: #e0e7ff;
+        }
+
+        /* -- 4. Fully Stretched Footer  */
+        footer {
+            background-color: #ffffff; 
+            padding: 25px 40px;
+            display: flex;
+            justify-content: space-around;
+        }
+        footer a {
+            color: #71717a; 
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        footer a:hover {
+            color: #18181b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mohammed Rayan</h1>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="profile-icon">👤</div>
+            <h2>Hi! I'm Mohammed Rayan</h2>
+            <p>Student . Cybersecurity Enthusiast</p>
+            <a href="#" class="btn-work">View my work</a>
+        </section>
+
+        <section class="cards-container">
+            
+            <div class="card">
+                <div class="card-icon">👤</div>
+                <h3>Who am i?</h3>
+                <p>My name is Mohammed Rayan. I'm a student passionate about Cybersecurity.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>What do i do?</h3>
+                <p>I tend to do courses to enhance my knowledge. Courses vary from cybersecurity from Coursera and challenges from UK Bebras.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📜</div>
+                <h3>Things i've learnt</h3>
+                <p>Network security . Ethical hacking . Problem Solving . Critical Thinking</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Email</a>
+    </footer>
+
+</body>
+</html>
